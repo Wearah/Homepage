@@ -817,6 +817,8 @@
       <button onclick="showCategory('bracelets', this)">BRACELETS</button>
       <button onclick="showCategory('necklaces', this)">NECKLACES</button>
       <button onclick="showCategory('anklets', this)">ANKLETS</button>
+      <button onclick="showCategory('armlets', this)">ARMLETS</button>
+      <button onclick="showCategory('rings', this)">RINGS</button>
     </nav>
 
     <!-- PRODUCT SECTION -->
@@ -1099,6 +1101,8 @@
         bracelets: [],
         necklaces: [],
         anklets: [],
+        armlets: [],
+        rings: [],
       };
 
       let cart = [];
@@ -1726,6 +1730,8 @@ Please confirm my order. Thank you!`;
           bracelets: [],
           necklaces: [],
           anklets: [],
+          armlets: [],
+          rings: [],
         };
         rows.slice(1).forEach((cells) => {
           const item = {};
